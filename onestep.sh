@@ -19,10 +19,6 @@ PACKAGESPACMAN=(
     "xorg-xinit"
     "xorg-server"
     "base-devel"
-    "thunar"
-    "thunar-archive-plugin"
-    "thunar-volman"
-    "mousepad"
     "ly"
 )
 
