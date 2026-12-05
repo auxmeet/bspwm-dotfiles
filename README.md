@@ -79,12 +79,6 @@ sudo ./onestep.sh
 
 - base-devel - Package group used for compiling and building software.
 
-- thunar - Fast lightweight file manager from Xfce4
-
-- thunar-archive-plugin - Archive extension for the Thunar File Manager lets you right-click files and folders to make or open zip and tar files
-
-- thunar-volman - Volume manager extension for the Thunar File Manager lets handles removable drives and media automatically
-  
 - ly - Lightweight command-line Display Manager.
 
 ## Installed with git:
