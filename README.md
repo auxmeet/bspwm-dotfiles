@@ -85,10 +85,6 @@ sudo ./onestep.sh
 
 - thunar-volman - Volume manager extension for the Thunar File Manager lets handles removable drives and media automatically
   
-- gamemode - Background program and library tool if you play games on your computer this program turn performance boosts.
-
-- lib32-gamemode - Is 32-bit version of gamemode.
-  
 - ly - Lightweight command-line Display Manager.
 
 ## Installed with git:
